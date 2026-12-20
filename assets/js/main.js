@@ -1,3 +1,9 @@
+/*!
+ * DebTech Development (Ondernemingsnr. 1044.806.103)
+ * Copyright (c) 2026 DebTech Development. Alle rechten voorbehouden.
+ * Gebruik uitsluitend conform de bijgeleverde LICENSE.
+ */
+
 /**
  * TUV-Framework Main Script
  */
