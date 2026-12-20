@@ -1,4 +1,10 @@
-﻿:root {
+/*!
+ * DebTech Development (Ondernemingsnr. 1044.806.103)
+ * Copyright (c) 2026 DebTech Development. Alle rechten voorbehouden.
+ * Gebruik uitsluitend conform de bijgeleverde LICENSE.
+ */
+
+:root {
     --bg-void: #07090f;
     --bg-panel: #0e1320;
     --bg-panel-elevated: #141b2e;
